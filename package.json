@@ -1,0 +1,12 @@
+{
+  "name": "root-project-2",
+  "version": "1.0.0",
+  "description": "A Task Management Application built using the MERN stack. It features a scalable MVC-based backend architecture and a responsive frontend user interface to handle your productivity needs.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
